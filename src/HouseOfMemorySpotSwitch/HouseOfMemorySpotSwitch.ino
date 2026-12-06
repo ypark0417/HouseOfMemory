@@ -8,7 +8,6 @@ const int spotPin4 = 8;
 const int spotPin5 = 10;
 const int spotPin6 = 11;
 
-
 int spots[maxSpots] = {
   spotPin1,
   spotPin2,
@@ -34,8 +33,4 @@ void loop() {
     Serial.printf("spotPin%i %i\n", i+1, switchState);
     delay(10);
   }
-
-  // int spotPin1State = digitalRead(spotPin1);
-  // Serial.println(spotPin1State);
-  // delay(50);
 }
