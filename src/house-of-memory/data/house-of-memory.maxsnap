@@ -1,0 +1,31 @@
+{
+    "filetype": "C74Snapshot",
+    "version": 2,
+    "minorversion": 0,
+    "name": "house-of-memory",
+    "origin": "house-of-memory",
+    "type": "patcher",
+    "subtype": "Undefined",
+    "embed": 1,
+    "snapshot": {
+        "valuedictionary": {
+            "parameter_values": {
+                "live.gain~": 0.0,
+                "live.gain~[1]": 0.0,
+                "live.gain~[2]": 0.0,
+                "live.gain~[3]": 0.0,
+                "live.gain~[4]": 0.0,
+                "live.gain~[5]": -3.0,
+                "live.gain~[6]": 0.0,
+                "live.gain~[7]": 0.0,
+                "toggle": 1.0,
+                "toggle[1]": 0.0,
+                "toggle[2]": 0.0,
+                "toggle[3]": 0.0,
+                "toggle[4]": 0.0,
+                "toggle[5]": 0.0,
+                "toggle[6]": 0.0
+            }
+        }
+    }
+}
